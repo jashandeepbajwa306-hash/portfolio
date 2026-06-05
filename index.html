@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jashan Bajwa | Academic & Co-Curricular Portfolio</title>
+    <style>
+        /* Modern Premium European Design */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+            line-height: 1.7;
+        }
+
+        /* Navigation Header with Modern Glassmorphism & Gradient Border */
+        header {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid #e2e8f0;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            font-size: 24px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #2563eb, #06b6d4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        nav a {
+            color: #475569;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 600;
+            transition: color 0.2s ease;
+        }
+
+        nav a:hover {
+            color: #2563eb;
+        }
+
+        /* Hero Header with Vibrant Academic Gradient */
+        .hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #2563eb 100%);
+            color: #ffffff;
+            padding: 120px 8%;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+            background: linear-gradient(to right, #ffffff, #e2e8f0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #cbd5e1;
+            max-width: 750px;
+            margin: 0 auto;
+            font-weight: 400;
+        }
+
+        /* Sections Layout */
+        .section {
+            padding: 90px 8%;
+        }
+
+        .section-title {
+            font-size: 30px;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 40px;
+            position: relative;
+            display: inline-block;
+        }
+
+        /* Underline gradient for titles */
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(to right, #2563eb, #06b6d4);
+            border-radius: 2px;
+        }
+
+        /* Journey Container */
+        .journey-text {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+        }
+
+        .journey-text p {
+            margin-bottom: 22px;
+            font-size: 16px;
+            color: #334155;
+        }
+
+        /* Premium Grades & IELTS Tables Layout */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .table-container {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+        }
+
+        .table-container h3 {
+            font-size: 18px;
+            margin-bottom: 15px;
+            color: #0f172a;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .custom-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .custom-table th, .custom-table td {
+            padding: 12px 15px;
+            text-align: left;
+            font-size: 15px;
+        }
+
+        .custom-table tr {
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .custom-table th {
+            background-color: #f8fafc;
+            color: #475569;
+            font-weight: 600;
+        }
+
+        .custom-table td strong {
+            color: #2563eb;
+        }
+
+        /* Skills Cards */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+        }
+
+        .skill-card {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            border-top: 4px solid #2563eb;
+            border-left: 1px solid #e2e8f0;
+            border-right: 1px solid #e2e8f0;
+            border-bottom: 1px solid #e2e8f0;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+            transition: transform 0.2s ease;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .skill-card:nth-child(even) {
+            border-top-color: #06b6d4;
+        }
+
+        .skill-card h4 {
+            color: #0f172a;
+            margin-bottom: 10px;
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        /* Structured 11 Certificates Layout */
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .cert-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: box-shadow 0.3s ease;
+        }
+
+        .cert-card:hover {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .cert-info h3 {
+            font-size: 18px;
+            color: #0f172a;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .cert-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #e0f2fe, #ccfbf1);
+            color: #0369a1;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            align-self: flex-start;
+        }
+
+        .cert-card p {
+            color: #475569;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .cert-image-container {
+            width: 100%;
+            height: 180px;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            overflow: hidden;
+            background-color: #f8fafc;
+        }
+
+        .cert-image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .cert-image-container img:hover {
+            transform: scale(1.04);
+        }
+
+        /* German-Standard Clean Corporate Footer */
+        footer {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #ffffff;
+            text-align: center;
+            padding: 80px 8%;
+            border-top: 4px solid #2563eb;
+        }
+
+        footer h3 {
+            font-size: 26px;
+            font-weight: 800;
+            margin-bottom: 15px;
+            letter-spacing: -0.5px;
+        }
+
+        footer p {
+            color: #94a3b8;
+            max-width: 650px;
+            margin: 0 auto 30px auto;
+            font-size: 16px;
+        }
+
+        .footer-line {
+            height: 1px;
+            background: #334155;
+            margin-bottom: 25px;
+        }
+
+        .statement-badge {
+            display: inline-block;
+            border: 1px solid #334155;
+            padding: 6px 16px;
+            border-radius: 4px;
+            font-size: 12px;
+            color: #cbd5e1;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <h1>Jashan Bajwa</h1>
+        <nav>
+            <a href="#journey">Journey & Academics</a>
+            <a href="#skills">Core Skills</a>
+            <a href="#co-curricular">Co-Curricular (11)</a>
+        </nav>
+    </header>
+
+    <!-- Hero Header -->
+    <section class="hero">
+        <h2>Jashan Bajwa</h2>
+        <p>Prospective Computer Science Engineering Student | Fully Prepared for Academic Progression in Germany</p>
+    </section>
+
+    <!-- My Life Journey Section -->
+    <section class="section" id="journey">
+        <h2 class="section-title">My Life Journey</h2>
+        <div class="journey-text">
+            <p><strong>Origins & Ambitions:</strong> My full name is Jashandeep Singh. I was born in Kharar, Punjab, India on June 27, 2008. Since my childhood, I have always been a unique child with big dreams. Over the years, my ultimate career goals evolved fluidly—from dreaming of becoming an astronaut, to exploring thoughts of being a teacher, an actor, and a lawyer. Ultimately, through growth and discovery, I found my definitive passion and final goal: I want to become a Computer Science Engineer, starting with my academic studies in Germany.</p>
+            
+            <p><strong>Overcoming Challenges:</strong> I completed my primary education at Gurukul International Public School, Kurali, studying from Nursery up to the 7th grade. Due to the unexpected challenges presented globally by the Covid-19 pandemic, I transitioned to a government school, G.S.S.S. School Mundhon Sangtian. Adapting to this sharp shift in environments brought initial structural challenges, but through dedication, I became a leading academic star of the school. I proudly represented my institution across various competitive events from the Block level up to the District level, consistently holding distinct top positions.</p>
+            
+            <p><strong>High School Foundation:</strong> I passed my 10th-grade examinations with an overall 'A' grade. Moving forward into higher secondary school to build my technical stream, I pursued the PCM track (Physics, Chemistry, Mathematics) alongside English, Punjabi, and Computer Science. I graduated my 12th-grade board exams with an impressive overall score of <b>86% (A Grade)</b>.</p>
+
+            <!-- Academic Performance Grids -->
+            <div class="stats-grid">
+                
+                <!-- 12th Grade Scores -->
+                <div class="table-container">
+                    <h3>12th Grade Board Scores</h3>
+                    <table class="custom-table">
+                        <thead>
+                            <tr><th>Subject</th><th>Score</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>English</td><td><strong>95</strong> / 100</td></tr>
+                            <tr><td>Punjabi</td><td><strong>93</strong> / 100</td></tr>
+                            <tr><td>Computer Science</td><td><strong>89</strong> / 100</td></tr>
+                            <tr><td>Chemistry</td><td><strong>85</strong> / 100</td></tr>
+                            <tr><td>Mathematics</td><td><strong>84</strong> / 100</td></tr>
+                            <tr><td>Physics</td><td><strong>72</strong> / 100</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- IELTS Language Metrics -->
+                <div class="table-container">
+                    <h3>IELTS Academic Language Proficiency</h3>
+                    <table class="custom-table">
+                        <thead>
+                            <tr><th>Module</th><th>Band Score</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Listening</td><td><strong>6.5</strong></td></tr>
+                            <tr><td>Writing</td><td><strong>6.5</strong></td></tr>
+                            <tr><td>Speaking</td><td><strong>6.5</strong></td></tr>
+                            <tr><td>Reading</td><td>5.5</td></tr>
+                            <tr style="background-color: #f8fafc; font-weight: bold;">
+                                <td>Overall Band</td>
+                                <td><span style="color:#2563eb;">6.5</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Skills Section -->
+    <section class="section" id="skills" style="background-color: #f1f5f9;">
+        <h2 class="section-title">Key Competencies</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h4>Multilingual Capabilities</h4>
+                <p>Fluently speak and write 4 languages: English, Punjabi, Hindi, and actively learning German for technical integration.</p>
+            </div>
+            <div class="skill-card">
+                <h4>Advanced Communication</h4>
+                <p>Exceptional public speaking and written presentation skills developed through district-level student competitions.</p>
+            </div>
+            <div class="skill-card">
+                <h4>Structured Pedagogy</h4>
+                <p>Strong teaching skills with an innate ability to process complex technological data and clearly explain it to others.</p>
+            </div>
+            <div class="skill-card">
+                <h4>Creative Strategy & Planning</h4>
+                <p>Possess a highly creative, inventive mind paired with structured logic as a systematic idea planner.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Co-Curricular Achievements Section (All 11 slots generated cleanly) -->
+    <section class="section" id="co-curricular">
+        <h2 class="section-title">Co-Curricular Achievements & Certifications</h2>
+        <div class="cert-grid">
+            
+            <!-- Activity 1 -->
+            <div class="cert-card">
+                <div class="cert-info">
+                    <span class="cert-badge">District Level</span>
+                    <h3>Co-Curricular Achievement I</h3>
+                    <p>Verified certificate for securing a top position in district-level regional school competitions.</p>
+                </div>
+                <div class="cert-image-container"><img src="images/cert1.jpg" alt="Co-Curricular Certificate 1"></div>
+            </div>
+
+            <!-- Activity 2 -->
+            <div class="cert-card">
+                <div class="cert-info">
+                    <span class="cert-badge">Block Level</span>
+                    <h3>Co-Curricular Achievement II</h3>
+                    <p>Awarded for excellence and active performance while representing the school at the block level.</p>
+                </div>
+                <div class="cert-image-container"><img src="images/cert2.jpg" alt="Co-Curricular Certificate 2"></div>
+            </div>
+
+            <!-- Activity 3 -->
+            <div class="cert-card">
+                <div class="cert-info">
+                    <span class="cert-badge">Leadership</span>
+                    <h3>School Representation Honor</h3>
+                    <p>Recognized for outstanding co-curricular contributions and institutional representation.</p>
+                </div>
+                <div class="cert-image-container"><img src="images/cert3.jpg" alt="Co-Curricular Certificate 3"></div>
+            </div>
+
+            <!-- Activity 4 -->
+            <div class="cert-card">
+                <div class="cert-info">
+                    <span class="cert-badge">Competition</span>
+                    <h3>Certificate of Merit IV</h3>
+                    <p>Awarded for competitive excellence in high school co-curricular events.</p>
+                </div>
+                <div class="cert-image-container"><img src="images/cert4.jpg" alt="Co-Curricular Certificate 4"></div>
+            </div>
+
+            <!-- Activity 5 -->
+            <div class="cert-card">
+                <div class="cert-info">
+                    <span class="cert-badge">Cultural / Sports</span>
+                    <h3>Certificate of Excellence V</h3>
+                    <p>Earned through high-level involvement in active school events and team collaborations.</p>
+                </div>
+                <div class="cert-image-container"><img src="images/cert5.jpg" alt="Co-Curricular Certificate 5"></div>
+            </div>
+
+            <!-- Activity 6 -->
+            <div class="cert-card">
+                <div class="cert-info">
+                    <span class="cert-badge">Competition</span>
+                    <h3>Certificate of Achievement VI</h3>
+                    <p>Honored for proving performance skills during regional school events.</p>
+                </div>
+                <div class="cert-image-container"><img src="images/cert6.jpg" alt="Co-Curricular Certificate 6"></div>
+            </div>
+
+            <!-- Activity 7 -->
+            <div class="cert-card">
+                <div class="cert-info">
+                    <span class="cert-badge">School Level</span>
+                    <h3>Certificate of Performance VII</h3>
+                    <p>Recognized for consistently participating in school initiatives outside the regular classroom.</p>
+                </div>
+                <div class="cert-image-container"><img src="images/cert7.jpg" alt="Co-Curricular Certificate 7"></div>
+            </div>
+
+            <!-- Activity 8 -->
+            <div class="cert-card">
+                <div class="cert-info">
+                    <span class="cert-badge">Participation</span>
+                    <h3>Certificate of Engagement VIII</h3>
+                    <p>Documented contribution to inter-school structural or cultural programs.</p>
+                </div>
+                <div class="cert-image-container"><img src="images/cert8.jpg" alt="Co-Curricular Certificate 8"></div>
+            </div>
+
+            <!-- Activity 9 -->
+            <div class="cert-card">
+                <div class="cert-info">
+                    <span class="cert-badge">Distinction</span>
+                    <h3>Certificate of Merit IX</h3>
+                    <p>Awarded for achieving top-tier recognition in specialized school-wide competitions.</p>
+                </div>
+                <div class="cert-image-container"><img src="images/cert9.jpg" alt="Co-Curricular Certificate 9"></div>
+            </div>
+
+            <!-- Activity 10 -->
+            <div class="cert-card">
+                <div class="cert-info">
+                    <span class="cert-badge">Leadership</span>
+                    <h3>Certificate of Achievement X</h3>
+                    <p>Presented for demonstrating core interpersonal skills and organizing student events.</p>
+                </div>
+                <div class="cert-image-container"><img src="images/cert10.jpg" alt="Co-Curricular Certificate 10"></div>
+            </div>
+
+            <!-- Activity 11 -->
+            <div class="cert-card">
+                <div class="cert-info">
+                    <span class="cert-badge">Institutional Award</span>
+                    <h3>Certificate of Honor XI</h3>
+                    <p>Awarded for keeping a stellar profile of active co-curricular dedication across multiple terms.</p>
+                </div>
+                <div class="cert-image-container"><img src="images/cert11.jpg" alt="Co-Curricular Certificate 11"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Professional European Corporate Ending Footer -->
+    <footer>
+        <h3>Declaration & Strategic Alignment</h3>
+        <p>I hereby present this profile as a true and organized summary of my academic history, performance metrics, and co-curricular intent. I am fully committed to dedicating this baseline toward an intensive, successful Computer Science Engineering undergraduate track within Germany.</p>
+        <div class="footer-line"></div>
+        <div class="statement-badge">Designed for Academic Evaluation • Jashan Bajwa</div>
+    </footer>
+
+</body>
+</html>
+
